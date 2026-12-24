@@ -190,7 +190,7 @@ class SecureDialer:
                 raise EndpointPolicyError(
                     "dns_resolution_failed",
                     f"DNS resolution returned no addresses for {endpoint.host!r}",
-                )
+                ) from None
         else:
             addresses = (str(literal),)
 

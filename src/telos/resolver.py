@@ -33,7 +33,7 @@ def resolve_endpoint(
             raise EndpointPolicyError("dns_resolution_failed", f"DNS resolution failed for {endpoint.host!r}") from exc
         addresses = tuple(dict.fromkeys(info[4][0] for info in infos if info and len(info) >= 5 and info[4]))
         if not addresses:
-            raise EndpointPolicyError("dns_resolution_failed", f"DNS resolution returned no addresses for {endpoint.host!r}")
+            raise EndpointPolicyError("dns_resolution_failed", f"DNS resolution returned no addresses for {endpoint.host!r}") from None
     public_flags = []
     for address in addresses:
         assert_address_allowed(

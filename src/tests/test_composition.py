@@ -1,4 +1,6 @@
-import socket,pytest
+import socket
+
+import pytest
 from telos import EndpointAuthorizer,EndpointPolicyError,EndpointPurpose,TransportPolicy,authorize_url
 def private_resolver(host,port):return [(socket.AF_INET,socket.SOCK_STREAM,0,"",("10.0.0.5",port))]
 def public_resolver(host,port):return [(socket.AF_INET,socket.SOCK_STREAM,0,"",("93.184.216.34",port))]

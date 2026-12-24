@@ -1,4 +1,7 @@
-import socket,ssl,pytest
+import socket
+import ssl
+
+import pytest
 import telos.transport as transport
 from telos import EndpointAuthorizer,EndpointPolicyError,EndpointPurpose,TransportPolicy
 def resolver_to(address):
